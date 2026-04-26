@@ -1,0 +1,21 @@
+# Cache, Temporários e Arquivos Locais
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Arquivos Compilados (O Git não deve guardar DLLs, pois a engine gera isso)
+Binaries/
+Build/
+
+# Arquivos de IDE (Visual Studio, VSCode, Rider)
+.vscode/
+.vs/
+.idea/
+*.sln
+*.suo
+*.xcworkspace
+*.code-workspace
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
